@@ -116,4 +116,4 @@ Videos are saved to your system **Downloads** folder (`C:\Users\<username>\Downl
 
 ### 📄 License
 
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0)
